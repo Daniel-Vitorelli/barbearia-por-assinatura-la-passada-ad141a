@@ -1,2 +1,3 @@
-# barbearia-por-assinatura-la-passada-ad141a
-Barbearia em Jardim Sao Guilherme, Sorocaba - site oficial
+# Barbearia por assinatura La Passada
+
+Site gerado com dados publicos do Google Maps.
